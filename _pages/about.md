@@ -32,8 +32,9 @@ social: false  # includes social icons at the bottom of the page
 </span>
 
 
-Hi, I am an Assistant Professor in the Department of Artificial Intelligence at [Inha University](https://eng.inha.ac.kr/eng/3915/subview..do), where I lead the [NAIS Lab (Networking, AI and Systems Lab)](https://sites.google.com/view/nais-lab/home). Prior to joining Inha, I was a postdoctoral researcher at Carnegie Mellon University, where I worked with [Prof. Srinivasan Seshan](https://www.cs.cmu.edu/~srini/) and [Prof. Anthony Rowe](https://users.ece.cmu.edu/~agr/).
-Before that, I received my Ph.D. from KAIST, advised by [Prof. Dongsu Han](https://ina.kaist.ac.kr/team/dongsuh).
+I am an Assistant Professor in the Department of Artificial Intelligence at [Inha University](https://eng.inha.ac.kr/eng/3915/subview..do), where I lead the [NAIS Lab (Networking, AI and Systems Lab)](https://sites.google.com/view/nais-lab/home). Previously, I was a Postdoctoral Research Associate at Carnegie Mellon University (2024-2025), working with [Prof. Srinivasan Seshan](https://www.cs.cmu.edu/~srini/) and [Prof. Anthony Rowe](https://users.ece.cmu.edu/~agr/). I received my Ph.D. (2024) and M.S. (2020) in Electrical Engineering from KAIST, advised by [Prof. Dongsu Han](https://ina.kaist.ac.kr/team/dongsuh), and my B.S. in Electrical Engineering from KAIST (2018).
+
+I collaborate closely with the [INA Research Group](https://ina.kaist.ac.kr/) at KAIST and the [WiSE Lab](https://wise.ece.cmu.edu/) at CMU, as well as with industry researchers at Samsung, Meta, Rebellions, and others.
 
 My research interests lie in networked computer systems and applications, including multimedia applications, Internet services, cloud computing, and systems for AI. 
 <!-- My current research focuses on developing efficient networking solutions for multimedia applications and AI workloads. -->
@@ -114,44 +115,25 @@ My research interest lies in any computer systems or applications that are netwo
 </ul>
 </div>
 
-<h2 style="margin-top:20px">Academic Service</h2>
-
+<h2 style="margin-top:20px">Academic Services</h2>
 <div>
 <ul class="academic-service">
-
-  <li>
-    <b>Reviewer</b>, IEEE/ACM Transactions on Networking, 
-    2023 - Present
-  </li>
-
-  <li>
-    <b>Session Chair</b>, IEEE ICNP, 
-    2025
-  </li>
-
-  <li>
-    <b>Reviewer</b>, IEEE ISMAR, 
-    2026
-  </li>
-
-  <li>
-    <b>External Review Committee</b>, USENIX ATC, 
-    2025
-  </li>
-
-  <li>
-    <b>Reviewer</b>, IEEE VR, 
-    2025
-  </li>
-
-  <li>
-    <b>Reviewer</b>, ACM Multimedia, 
-    2025
-  </li>
-
+    <li><b>Program Committee</b>
+      <ul>
+          <li>ACM CoNEXT 2027</li>
+          <li>ACM SIGOPS ATC 2027</li>
+          <li>IEEE ICNP 2025 (Session Chair)</li>
+      </ul>
+    </li>
+    <li><b>Reviewer</b>
+      <ul>
+          <li>IEEE/ACM Transactions on Networking (2023 - Present)</li>
+          <li>2026: IEEE ISMAR</li>
+          <li>2025: IEEE VR, USENIX ATC (ERC), ACM Multimedia</li>
+      </ul>
+    </li>
 </ul>
 </div>
-
 
 <h2 style="margin-top:20px">Honors &amp; Awards</h2>
 
