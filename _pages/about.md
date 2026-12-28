@@ -32,9 +32,8 @@ social: false  # includes social icons at the bottom of the page
 </span>
 
 
-I am an Assistant Professor in the Department of Artificial Intelligence at [Inha University](https://eng.inha.ac.kr/eng/3915/subview..do), where I lead the [NAIS Lab (Networking, AI and Systems Lab)](https://sites.google.com/view/nais-lab/home). Previously, I was a Postdoctoral Research Associate at Carnegie Mellon University (2024-2025), working with [Prof. Srinivasan Seshan](https://www.cs.cmu.edu/~srini/) and [Prof. Anthony Rowe](https://users.ece.cmu.edu/~agr/). I received my Ph.D. (2024) and M.S. (2020) in Electrical Engineering from KAIST, advised by [Prof. Dongsu Han](https://ina.kaist.ac.kr/team/dongsuh), and my B.S. in Electrical Engineering from KAIST (2018).
-
-I collaborate closely with the [INA Research Group](https://ina.kaist.ac.kr/) at KAIST and the [WiSE Lab](https://wise.ece.cmu.edu/) at CMU, as well as with industry researchers at Samsung, Meta, Rebellions, and others.
+I am an Assistant Professor in the Department of Artificial Intelligence at [Inha University](https://eng.inha.ac.kr/eng/3915/subview..do), where I lead the [NAIS Lab (Networking, AI and Systems Lab)](https://sites.google.com/view/nais-lab/home). Prior to joining Inha, I was a postdoctoral researcher at Carnegie Mellon University, where I worked with [Prof. Srinivasan Seshan](https://www.cs.cmu.edu/~srini/) and [Prof. Anthony Rowe](https://users.ece.cmu.edu/~agr/).
+Before that, I received my Ph.D. from KAIST, advised by [Prof. Dongsu Han](https://ina.kaist.ac.kr/team/dongsuh).
 
 My research interests lie in networked computer systems and applications, including multimedia applications, Internet services, cloud computing, and systems for AI. 
 <!-- My current research focuses on developing efficient networking solutions for multimedia applications and AI workloads. -->
